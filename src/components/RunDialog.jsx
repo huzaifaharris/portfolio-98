@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { icon } from '../data/fs';
 
 // Start > Run... : opens apps, files and web addresses.
-const RUN_HINTS = ['hidayah', 'resume', 'cmd', 'iexplore', 'winamp', 'paint', 'findustad', 'github.com/sourceHarris'];
+const RUN_HINTS = ['hidayah', 'resume', 'cmd', 'iexplore', 'winamp', 'paint', 'findustad', 'github.com/huzaifaharris'];
 
 const RunDialog = ({ onRun, onClose }) => {
   const [value, setValue] = useState('');

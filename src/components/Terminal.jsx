@@ -121,7 +121,7 @@ const Terminal = ({ onAction }) => {
       case 'sudo': say('Nice try. This is MS-DOS - everyone is root here.'); break;
       case 'rm': case 'del': case 'deltree': say('Access denied. Harris worked hard on these files.'); break;
       case 'format': say('Formatting drive C:...'); setTimeout(() => onAction('bsod'), 900); break;
-      case 'git': say(arg.startsWith('push') ? 'Everything up-to-date.' : 'git: try it on github.com/sourceHarris'); break;
+      case 'git': say(arg.startsWith('push') ? 'Everything up-to-date.' : 'git: try it on github.com/huzaifaharris'); break;
       default: say('Bad command or file name');
     }
 
