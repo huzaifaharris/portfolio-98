@@ -155,7 +155,7 @@ const InternetExplorer = ({ startUrl = HOME, onOpenWindow }) => {
         <h2 style={S.h2}>Activities</h2>
         <ul>{PROFILE.activities.map((c) => <li key={c}>{c}</li>)}</ul>
         <h2 style={S.h2}>Find me</h2>
-        <p><Ext href={LINKS.github}>github.com/sourceHarris</Ext> &middot; <Ext href={LINKS.linkedin}>linkedin.com/in/sourceharris</Ext></p>
+        <p><Ext href={LINKS.github}>github.com/huzaifaharris</Ext> &middot; <Ext href={LINKS.linkedin}>linkedin.com/in/huzaifaharris</Ext></p>
       </div>
     ),
     projects: () => (

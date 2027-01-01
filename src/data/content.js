@@ -2,13 +2,13 @@
 // Keep it factual: this site is public.
 
 export const LINKS = {
-  github: 'https://github.com/sourceHarris',
-  linkedin: 'https://linkedin.com/in/sourceharris',
+  github: 'https://github.com/huzaifaharris',
+  linkedin: 'https://linkedin.com/in/huzaifaharris',
   filmhex: 'https://filmhex.com',
-  hidayah: 'https://github.com/sourceHarris/hidayah',
-  mlSpec: 'https://github.com/sourceHarris/machine-learning-specialization',
-  spacex: 'https://github.com/sourceHarris/spacex-falcon9-capstone',
-  ironpulse: 'https://github.com/sourceHarris/IronPulse-Fitness',
+  hidayah: 'https://github.com/huzaifaharris/hidayah',
+  mlSpec: 'https://github.com/huzaifaharris/machine-learning-specialization',
+  spacex: 'https://github.com/huzaifaharris/spacex-falcon9-capstone',
+  ironpulse: 'https://github.com/huzaifaharris/IronPulse-Fitness',
 };
 
 export const PROFILE = {
@@ -41,7 +41,7 @@ export const SKILLS = [
 export const RESUME = `HARRIS
 Data Scientist & AI/ML Engineer
 Kohat, Pakistan
-github.com/sourceHarris | linkedin.com/in/sourceharris
+github.com/huzaifaharris | linkedin.com/in/huzaifaharris
 
 SUMMARY
 -------
@@ -179,7 +179,7 @@ phone window. It is a guest demo:
 
 SOURCE
 ------
-github.com/sourceHarris/hidayah
+github.com/huzaifaharris/hidayah
 `;
 
 export const FINDUSTAD_README = `FINDUSTAD - README.TXT
@@ -250,7 +250,7 @@ Project: handwritten digit classifier (0 vs 1)
 - 1,763 of 1,764 unseen test images correct (99.94%)
 - Binary 0-vs-1 only, not full ten-digit recognition
 
-Source: github.com/sourceHarris/machine-learning-specialization
+Source: github.com/huzaifaharris/machine-learning-specialization
 `;
 
 export const SPACEX_NOTE = `SPACEX FALCON 9 - FIRST-STAGE LANDING
@@ -271,7 +271,7 @@ Question: will the first stage come back?
 Dataset: the course's historical snapshot, 90
 launches (2010-2020).
 
-Source: github.com/sourceHarris/spacex-falcon9-capstone
+Source: github.com/huzaifaharris/spacex-falcon9-capstone
 `;
 
 export const IRONPULSE_NOTE = `IRONPULSE - CLASS RECOMMENDER DATA
@@ -286,7 +286,7 @@ A data pipeline for a gym class recommender.
   testing
 - Set-intersection checks prove zero leakage
 
-Source: github.com/sourceHarris/IronPulse-Fitness
+Source: github.com/huzaifaharris/IronPulse-Fitness
 `;
 
 export const FILMHEX_NOTE = `FILMHEX
@@ -324,7 +324,7 @@ TRY THESE
 - Start > Settings > Display Properties for wallpapers
 - Leave it idle for a minute...
 
-Made with React and Vite. github.com/sourceHarris
+Made with React and Vite. github.com/huzaifaharris
 `;
 
 export const RECYCLE_NOTES = {

@@ -21,7 +21,7 @@ A 3-second boot (any key skips it, and a refresh goes straight to the desktop), 
 
 - **My Computer** – who I am, at a glance
 - **My Projects** – `Hidayah` (README.txt + Hidayah.exe), `Findustad` (README.txt, app coming), `Data Science`, and links to GitHub
-- **Hidayah.exe** – my final year project, [Hidayah](https://github.com/sourceHarris/hidayah), running for real inside a Windows 98-style phone (guest demo: the AI chat needs its server, which isn't hosted here)
+- **Hidayah.exe** – my final year project, [Hidayah](https://github.com/huzaifaharris/hidayah), running for real inside a Windows 98-style phone (guest demo: the AI chat needs its server, which isn't hosted here)
 - **Resume.txt** – my resume in Notepad
 - **Internet Explorer** – a small offline web at `harris.home`: about, projects, skills, data science, FilmHex, a guestbook and hit counter, plus a search engine at `seek.home`
 - **MS-DOS Prompt** – a real little shell over the same files: `dir`, `cd`, `type`, `start`, `whoami`, `skills`, `sysinfo`, `git log`… (`help` lists them; Tab completes, arrows recall)

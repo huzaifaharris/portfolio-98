@@ -3,8 +3,8 @@ import React from 'react';
 import { LINKS as L } from '../data/content';
 
 const LINKS = [
-  { label: 'GitHub', href: L.github, text: 'github.com/sourceHarris' },
-  { label: 'LinkedIn', href: L.linkedin, text: 'linkedin.com/in/sourceharris' },
+  { label: 'GitHub', href: L.github, text: 'github.com/huzaifaharris' },
+  { label: 'LinkedIn', href: L.linkedin, text: 'linkedin.com/in/huzaifaharris' },
   { label: 'FilmHex', href: L.filmhex, text: 'filmhex.com' },
 ];
 
